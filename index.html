@@ -1,22 +1,1144 @@
 ﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para Hellen, meu amor ❤️</title>
-<style>
-:root{--rose:#d81b60;--wine:#641f3c;--ink:#4a2140;--soft:#fff7f9;--pink:#ffd0dc}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);line-height:1.75;text-align:center;overflow-x:hidden;background:radial-gradient(circle at 12% 10%,#fff 0 3px,transparent 4px),linear-gradient(135deg,#fff8fa,#ffd9e4 52%,#f39ab4);background-size:34px 34px,auto}body:before{content:'♡';position:fixed;z-index:0;left:3%;top:8%;font-size:18rem;color:#fff6;pointer-events:none}.page{position:relative;z-index:1;max-width:1050px;margin:auto;padding:35px 22px 0}.hero{min-height:88vh;display:grid;place-items:center;padding:55px 0}.eyebrow{font:700 .75rem Arial,Helvetica,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);margin-bottom:18px}.hero h1,.card h2,footer h2{font-family:'Brush Script MT','Segoe Script','Lucida Handwriting',cursive;font-weight:700;color:var(--rose);line-height:1}.hero h1{font-size:clamp(3.8rem,9vw,8rem);text-shadow:2px 3px 0 #fff8}.hero h1 span{display:block;color:var(--wine)}.hero p{max-width:760px;margin:28px auto 0;font-size:clamp(1.15rem,2vw,1.45rem);font-style:italic}.button{display:inline-block;margin-top:30px;padding:12px 25px;border:1px solid var(--rose);border-radius:30px;color:var(--rose);text-decoration:none;background:#fff8;transition:.3s}.button:hover{background:var(--rose);color:white;transform:translateY(-3px)}.card{margin:35px auto;padding:clamp(28px,5vw,60px);background:#fffffff0;border:1px solid #fff;border-radius:25px;box-shadow:0 15px 45px #8b34501f}.card h2{font-size:clamp(2.8rem,6vw,5rem);margin-bottom:20px}.card p{font-size:clamp(1.08rem,1.7vw,1.3rem);margin-bottom:20px}.card p:last-child{margin-bottom:0}.divider{color:var(--rose);font-size:2rem;margin:38px 0}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.photo{margin:0;aspect-ratio:3/4;border:5px solid white;border-radius:18px;overflow:hidden;background:var(--pink);box-shadow:0 8px 20px #6d27401c;transition:.3s}.photo:hover{transform:translateY(-7px) rotate(1deg)}.photo img{display:block;width:100%;height:100%;object-fit:cover}.promise{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}.promise span{display:block;padding:13px 22px;border-radius:20px;background:#fff8;color:var(--rose);font-weight:bold}.promise b{display:block;font-size:1.8rem}footer{position:relative;z-index:1;margin-top:65px;padding:65px 22px;color:#fff;background:linear-gradient(135deg,#741f3b,#c33d67)}footer h2{font-size:clamp(3.5rem,8vw,6.5rem);color:#fff;font-weight:400}footer p{max-width:760px;margin:18px auto 0;font-size:clamp(1.1rem,2vw,1.4rem)}.heart{position:fixed;bottom:-30px;z-index:3;color:#ed5b7e;pointer-events:none;animation:rise linear forwards}@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}@media(max-width:700px){.page{padding:20px 15px 0}.hero{min-height:82vh}.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.card{border-radius:19px}.hero h1{font-size:clamp(3.5rem,16vw,5.5rem)}}@media(max-width:380px){.gallery{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Hellen, com todo meu amor ♥</title>
+  <meta name="description" content="Um cantinho só nosso para lembrar o quanto eu gosto de você, Hellen." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-ivory: #fdf8f5;
+      --bg-blush: #f7e6ea;
+      --bg-card: #ffffff;
+      --wine: #3b0d1e;
+      --wine-deep: #260713;
+      --rose: #b82552;
+      --rose-soft: #d95c7f;
+      --gold: #c69663;
+      --ink: #2b141c;
+      --ink-muted: #684552;
+      --border-soft: rgba(184, 37, 82, 0.14);
+      --shadow-soft: 0 20px 50px rgba(59, 13, 30, 0.08);
+      --shadow-photo: 0 14px 30px rgba(43, 20, 28, 0.14);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background-color: var(--bg-ivory);
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(244, 213, 220, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 85% 32%, rgba(198, 150, 99, 0.12) 0%, transparent 42%),
+        radial-gradient(circle at 20% 78%, rgba(244, 213, 220, 0.45) 0%, transparent 48%);
+      line-height: 1.75;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle floating navigation */
+    .top-nav {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      background: rgba(253, 248, 245, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(184, 37, 82, 0.15);
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(59, 13, 30, 0.08);
+      max-width: calc(100vw - 24px);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .top-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .top-nav a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .top-nav a:hover,
+    .top-nav a:focus-visible {
+      color: var(--rose);
+      background: rgba(184, 37, 82, 0.08);
+      outline: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Typography */
+    .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .script {
+      font-family: 'Great Vibes', 'Brush Script MT', cursive;
+      font-weight: 400;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 14px;
+    }
+
+    .section-tag::before,
+    .section-tag::after {
+      content: '';
+      width: 18px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.45;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: 108px 0 64px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: clamp(32px, 5vw, 68px);
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.8rem, 5.6vw, 4.7rem);
+      font-weight: 600;
+      line-height: 1.06;
+      color: var(--wine);
+      margin-bottom: 22px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-text h1 em {
+      font-style: italic;
+      color: var(--rose);
+      font-weight: 600;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.04rem, 1.4vw, 1.18rem);
+      color: var(--ink-muted);
+      max-width: 540px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--rose), #921840);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 12px 26px rgba(184, 37, 82, 0.28);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(184, 37, 82, 0.36);
+      outline: none;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--border-soft);
+      color: var(--wine);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      background: #fff;
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-frame {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      aspect-ratio: 4 / 5;
+      border-radius: 220px 220px 28px 28px;
+      padding: 12px;
+      background: #fff;
+      box-shadow: 0 28px 60px rgba(59, 13, 30, 0.16);
+      border: 1px solid rgba(198, 150, 99, 0.35);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 210px 210px 18px 18px;
+      display: block;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--wine);
+      color: #fdf8f5;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      white-space: nowrap;
+      box-shadow: 0 10px 24px rgba(38, 7, 19, 0.28);
+      border: 1px solid rgba(198, 150, 99, 0.4);
+    }
+
+    /* Sections */
+    section {
+      padding: clamp(56px, 8vw, 96px) 0;
+    }
+
+    /* Letter Paper Card */
+    .letter-card {
+      position: relative;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: clamp(32px, 6vw, 68px);
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(198, 150, 99, 0.25);
+    }
+
+    .letter-card::before {
+      content: '';
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed rgba(184, 37, 82, 0.16);
+      border-radius: calc(var(--radius-lg) - 8px);
+      pointer-events: none;
+    }
+
+    .wax-seal {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #d83b6a, #8d1439);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin: 0 auto 20px;
+      box-shadow: 0 8px 20px rgba(141, 20, 57, 0.28);
+    }
+
+    .letter-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .letter-header h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+      color: var(--wine);
+      line-height: 1.15;
+    }
+
+    .letter-body {
+      max-width: 68ch;
+      margin: 0 auto;
+      font-size: clamp(1.02rem, 1.35vw, 1.12rem);
+      color: var(--ink);
+    }
+
+    .letter-body p + p {
+      margin-top: 20px;
+    }
+
+    .letter-body strong {
+      color: var(--rose);
+      font-weight: 600;
+    }
+
+    .letter-sign {
+      margin-top: 34px;
+      text-align: right;
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.3rem;
+      color: var(--rose);
+    }
+
+    /* Dark Velvet Confession Section */
+    .confession-section {
+      background: linear-gradient(155deg, var(--wine-deep) 0%, var(--wine) 55%, #4f1229 100%);
+      color: #fdf8f5;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .confession-section::before {
+      content: '♡';
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      font-size: 24rem;
+      color: rgba(255, 255, 255, 0.03);
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .confession-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .confession-inner .section-tag {
+      color: var(--gold);
+    }
+
+    .confession-inner h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 28px;
+      color: #fff;
+    }
+
+    .confession-inner h2 em {
+      color: #f4a8be;
+      font-style: italic;
+    }
+
+    .confession-quote {
+      border-left: 3px solid var(--gold);
+      padding-left: 22px;
+      margin: 28px 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+      line-height: 1.45;
+      color: #fde4ec;
+    }
+
+    .confession-text p {
+      font-size: clamp(1.02rem, 1.35vw, 1.12rem);
+      color: rgba(253, 248, 245, 0.88);
+      margin-bottom: 20px;
+    }
+
+    .confession-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Gallery */
+    .section-heading {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 44px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.3rem);
+      color: var(--wine);
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .section-heading p {
+      color: var(--ink-muted);
+      font-size: 1.04rem;
+    }
+
+    .polaroid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .polaroid {
+      background: #fff;
+      padding: 12px 12px 18px;
+      border-radius: 14px;
+      box-shadow: var(--shadow-photo);
+      border: 1px solid rgba(59, 13, 30, 0.06);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: left;
+    }
+
+    .polaroid:nth-child(odd) {
+      transform: rotate(-1deg);
+    }
+
+    .polaroid:nth-child(even) {
+      transform: rotate(1deg);
+    }
+
+    .polaroid:hover,
+    .polaroid:focus-visible {
+      transform: translateY(-6px) rotate(0deg) scale(1.015);
+      box-shadow: 0 22px 40px rgba(59, 13, 30, 0.18);
+      outline: 2px solid var(--rose);
+      outline-offset: 2px;
+    }
+
+    .polaroid-img-wrap {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-blush);
+    }
+
+    .polaroid-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .polaroid:hover .polaroid-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .polaroid-caption {
+      margin-top: 12px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--wine);
+      line-height: 1.3;
+      text-align: center;
+    }
+
+    /* Interactive Notes ("Abre quando...") */
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .note-card {
+      background: #fff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: 0 10px 28px rgba(59, 13, 30, 0.05);
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .note-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(184, 37, 82, 0.35);
+      box-shadow: 0 16px 34px rgba(59, 13, 30, 0.09);
+    }
+
+    .note-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .note-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--wine);
+    }
+
+    .note-toggle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--bg-blush);
+      color: var(--rose);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .note-card.is-open .note-toggle {
+      background: var(--rose);
+      color: #fff;
+      transform: rotate(45deg);
+    }
+
+    .note-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease, margin-top 0.32s ease;
+    }
+
+    .note-card.is-open .note-content {
+      grid-template-rows: 1fr;
+      margin-top: 14px;
+    }
+
+    .note-content > div {
+      overflow: hidden;
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(160deg, var(--wine) 0%, #7d1b3f 100%);
+      color: #fff;
+      text-align: center;
+      padding: clamp(56px, 8vw, 88px) 24px;
+      position: relative;
+    }
+
+    footer h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3.2rem, 7vw, 5.2rem);
+      font-weight: 400;
+      margin-bottom: 14px;
+      color: #fff;
+    }
+
+    footer p {
+      max-width: 600px;
+      margin: 0 auto 28px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.05rem;
+    }
+
+    .hug-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .hug-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+      transform: translateY(-2px);
+    }
+
+    .hug-feedback {
+      margin-top: 16px;
+      min-height: 24px;
+      font-size: 0.95rem;
+      color: #ffdbe6;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .hug-feedback.show {
+      opacity: 1;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(24, 5, 12, 0.9);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-box {
+      position: relative;
+      max-width: 90vw;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lightbox-box img {
+      max-width: 100%;
+      max-height: 74vh;
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      color: #fdf8f5;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      text-align: center;
+    }
+
+    .lightbox-counter {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.85rem;
+    }
+
+    .lightbox-close,
+    .lightbox-nav {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 50%;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .lightbox-close:hover,
+    .lightbox-nav:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .lightbox-close {
+      top: 20px;
+      right: 20px;
+    }
+
+    .lightbox-prev {
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lightbox-next {
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* Floating hearts */
+    .floating-heart {
+      position: fixed;
+      bottom: -24px;
+      z-index: 60;
+      pointer-events: none;
+      color: var(--rose-soft);
+      animation: floatUp linear forwards;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(0.9) rotate(0deg);
+        opacity: 0.85;
+      }
+      100% {
+        transform: translateY(-108vh) scale(1.15) rotate(22deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-lead {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-frame {
+        max-width: 340px;
+      }
+
+      .notes-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .polaroid-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .polaroid {
+        padding: 8px 8px 12px;
+      }
+
+      .polaroid-caption {
+        font-size: 0.98rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .floating-heart {
+        display: none;
+      }
+    }
+  </style>
 </head>
 <body>
-<main class="page">
-<section class="hero"><div><div class="eyebrow">Um cantinho só nosso</div><h1>Para a garota que faz o meu mundo <span>mais bonito.</span></h1><p>Hellen, tem coisas que apenas palavras não conseguem explicar. Decidi criar este espaço só nosso para eternizar o que sinto. Cada detalhe aqui foi pensado para tentar mostrar um pouquinho do tamanho do meu amor por você.</p><a class="button" href="#declaracao">Ler nossa história ↓</a></div></section>
-<section class="card" id="declaracao"><div class="eyebrow">Por que eu te amo</div><h2>Detalhes que são só seus</h2><p><strong>Você é a minha definição exata de perfeição.</strong> Não consigo escolher um único detalhe que me encante mais, porque você me fascina por inteiro, de corpo e alma. Cada traço do seu sorriso, o seu jeito único de ver o mundo, a sua voz e até as manias mais simples que você tem formam a pessoa mais incrível que já cruzou o meu caminho. Olhar para você é ter a certeza absoluta de que encontrei o grande amor da minha vida, alguém que domina os meus pensamentos e acelera o meu coração todos os dias.</p><p>Eu amo a sua essência, a forma como você ri e como ilumina qualquer ambiente. Você não é apenas a pessoa por quem me apaixonei, mas a minha melhor companhia para todas as horas. Meu amor por você cresce a cada novo dia e a cada nova descoberta sobre quem você é.</p></section>
-<div class="divider">♥　✦　♥</div>
-<section class="card" id="momentos"><div class="eyebrow">Nossos momentos</div><h2>Onde eu sempre quero estar</h2><p>O meu lugar favorito no mundo é exatamente onde você está. Quando olho para os momentos que já vivemos, não vejo apenas lembranças, vejo a história mais linda que eu poderia ter a sorte de construir. Você trouxe uma luz, uma paz e uma intensidade para os meus dias que eu sequer sabia que existiam.</p><p>Olhando para estas fotos, a única coisa que me vem à cabeça é a sorte enorme que eu tenho. Cada sorriso seu registrado aqui, cada abraço e cada história que já dividimos são o meu porto seguro. Você transforma os dias mais simples em memórias inesquecíveis.</p><div class="gallery"><figure class="photo"><img src="foto1.jpeg" alt="Momento especial nosso"></figure><figure class="photo"><img src="foto2.jpeg" alt="Lembrança especial"></figure><figure class="photo"><img src="foto3.jpeg" alt="Nosso momento"></figure><figure class="photo"><img src="foto4.jpeg" alt="Memória inesquecível"></figure></div></section>
-<section class="card"><div class="eyebrow">Uma promessa para você</div><h2>Amor sem fim</h2><p>O meu amor por você não conhece limites, barreiras ou fim. Hellen, eu poderia passar uma vida inteira tentando vasculhar o mundo atrás das palavras certas, mas a verdade é que o que eu sinto por você transcende qualquer idioma.</p><p>Eu te amo por quem você é na sua essência pura, por tudo o que me faz sentir e pela pessoa que eu me torno quando meus olhos encontram os seus. Eu prometo te amar, te cuidar, te valorizar e te admirar cada dia mais, por todos os dias da minha vida.</p><div class="promise"><span><b>♡</b>Amar</span><span><b>✧</b>Cuidar</span><span><b>∞</b>Escolher você</span></div></section>
-</main>
-<footer><h2>Te amo, Hellen.</h2><p>Este site é apenas uma pequena demonstração, porque o que eu sinto por você definitivamente não cabe em nenhuma tela.</p><p>Você é o meu grande amor, o meu lugar favorito e a parte mais bonita da minha vida. ❤️</p></footer>
-<script>function createHeart(){const h=document.createElement('span');h.className='heart';h.textContent=['♥','♡','❤'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=12+Math.random()*22+'px';h.style.animationDuration=5+Math.random()*5+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),10000)}setInterval(createHeart,650)</script>
+  <nav class="top-nav" aria-label="Navegação principal">
+    <a href="#carta">O quanto eu gosto de você</a>
+    <a href="#sinceridade">De coração aberto</a>
+    <a href="#momentos">Nossas fotos</a>
+    <a href="#bilhetes">Abre quando</a>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="section-tag">Um cantinho só nosso</div>
+          <h1>Para Hellen, <em>a melhor parte</em> dos meus dias.</h1>
+          <p class="hero-lead">
+            Às vezes eu não sei colocar pra fora tudo o que sinto do jeito que você merece.
+            Então eu fiz esse espaço aqui pra você nunca esquecer o quanto eu gosto de você,
+            o quanto você me faz bem e o quanto eu quero cuidar do que a gente tem.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#carta">Ler minha carta ♥</a>
+            <a class="btn-secondary" href="#momentos">Ver nossas fotos</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <figure class="hero-frame">
+            <img src="foto5.jpg" alt="Nós dois juntos de frente para o mar" />
+            <figcaption class="hero-badge">Você é o meu lugar favorito</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Declaração: O quanto eu gosto dela -->
+    <section id="carta">
+      <div class="container">
+        <article class="letter-card">
+          <div class="wax-seal" aria-hidden="true">♥</div>
+          <header class="letter-header">
+            <div class="section-tag">O quanto eu gosto de você</div>
+            <h2>Você faz tudo em mim ficar mais bonito</h2>
+          </header>
+
+          <div class="letter-body">
+            <p>
+              Hellen, se eu tentasse listar tudo o que eu gosto em você, esse site não teria fim.
+              Eu gosto do seu sorriso que desmonta qualquer dia ruim meu, do jeito que você me olha,
+              da sua voz e até das suas manias mais simples. <strong>Você tem uma luz que muda o ambiente inteiro
+              só por estar ali.</strong>
+            </p>
+            <p>
+              Com você, até os momentos mais comuns viram lembranças que eu quero guardar pra sempre.
+              Pode ser um passeio na beira do mar, um jogo juntos na arquibancada ou uma volta sem destino:
+              quando eu tô com você, tudo faz sentido. Você não é só a pessoa por quem eu sou apaixonado —
+              você é a minha paz, minha melhor companhia e a pessoa que eu penso primeiro em tudo o que eu faço.
+            </p>
+            <p>
+              Eu gosto de você de um jeito que nem cabe em texto. Gosto de te ver sorrindo, gosto de te abraçar
+              e sentir que o mundo lá fora desacelera, e gosto da vontade que você me dá de construir coisas
+              bonitas ao seu lado.
+            </p>
+          </div>
+
+          <div class="letter-sign">Com todo carinho do mundo, sempre seu.</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sinceridade e vulnerabilidade -->
+    <section id="sinceridade" class="confession-section">
+      <div class="container">
+        <div class="confession-inner">
+          <div class="section-tag">De coração aberto</div>
+          <h2>Eu sei que <em>não sou perfeito</em> — e às vezes é difícil lidar comigo.</h2>
+
+          <blockquote class="confession-quote">
+            “Eu sei que eu não mereço alguém tão incrível quanto você, mas espero de verdade
+            que você consiga ter paciência comigo e ficar.”
+          </blockquote>
+
+          <div class="confession-text">
+            <p>
+              Eu preciso ser sincero com você sobre uma coisa que eu penso muito: eu sei que lidar comigo
+              nem sempre é fácil. Eu tenho os meus defeitos, a minha teimosia, os momentos em que eu fecho
+              a cara, erro na forma de falar ou não sei demonstrar o que tô sentindo do jeito certo.
+            </p>
+            <p>
+              Muitas vezes eu olho pra você — pro seu coração bom, pra sua beleza, pro jeito que você se importa —
+              e sinto que eu nem mereço tudo isso. Eu tô longe de ser perfeito, e eu sei que em alguns dias
+              eu dou trabalho e testo a sua paciência.
+            </p>
+            <p>
+              Mas mesmo com todas as minhas falhas, existe uma coisa que nunca muda: o tamanho do que eu sinto
+              por você. Eu espero do fundo do coração que você consiga continuar aguentando esse meu jeito torto,
+              porque por você eu quero aprender, melhorar e ser todos os dias alguém mais à altura do amor que
+              você merece receber.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria de Fotos -->
+    <section id="momentos">
+      <div class="container">
+        <header class="section-heading">
+          <div class="section-tag">Nossos momentos</div>
+          <h2>Pedaços da nossa história</h2>
+          <p>Cada foto aqui guarda um sorriso, um abraço e a sorte gigante que eu tenho de viver isso com você. Clique em qualquer foto para ampliar.</p>
+        </header>
+
+        <div class="polaroid-grid" id="gallery">
+          <button type="button" class="polaroid" data-index="0">
+            <div class="polaroid-img-wrap">
+              <img src="foto5.jpg" alt="Nós dois na beira do mar de branco" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Você, eu e o mar</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="1">
+            <div class="polaroid-img-wrap">
+              <img src="foto6.jpg" alt="Nós dois com a camisa do Bahia no estádio" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Até na arquibancada somos um time</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="2">
+            <div class="polaroid-img-wrap">
+              <img src="foto1.jpeg" alt="Momento especial nosso" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Meu sorriso preferido</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="3">
+            <div class="polaroid-img-wrap">
+              <img src="foto7.jpg" alt="Nosso beijo juntos" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Onde o tempo desacelera</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="4">
+            <div class="polaroid-img-wrap">
+              <img src="foto8.jpg" alt="Selfie espontânea nossa" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Nossas bobeiras juntos</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="5">
+            <div class="polaroid-img-wrap">
+              <img src="foto2.jpeg" alt="Lembrança especial nossa" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Sempre quero estar perto</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="6">
+            <div class="polaroid-img-wrap">
+              <img src="foto9.jpg" alt="Foto no espelho abraçados" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Até nos rolês mais simples</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="7">
+            <div class="polaroid-img-wrap">
+              <img src="foto3.jpeg" alt="Nosso momento juntos" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Minha melhor companhia</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="8">
+            <div class="polaroid-img-wrap">
+              <img src="foto10.jpg" alt="Selfie no estádio com a camisa do Bahia" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Sol, Bahia e nós dois</div>
+          </button>
+
+          <button type="button" class="polaroid" data-index="9">
+            <div class="polaroid-img-wrap">
+              <img src="foto4.jpeg" alt="Memória inesquecível nossa" loading="lazy" />
+            </div>
+            <div class="polaroid-caption">Meu porto seguro</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bilhetes Interativos -->
+    <section id="bilhetes">
+      <div class="container">
+        <header class="section-heading">
+          <div class="section-tag">Bilhetes para você</div>
+          <h2>Abre quando precisar lembrar</h2>
+          <p>Toque em cada cartinha para ler o que eu deixei guardado pra você.</p>
+        </header>
+
+        <div class="notes-grid">
+          <button type="button" class="note-card" aria-expanded="false">
+            <div class="note-top">
+              <span class="note-title">Quando for difícil lidar comigo...</span>
+              <span class="note-toggle" aria-hidden="true">+</span>
+            </div>
+            <div class="note-content">
+              <div>
+                Respira fundo e lembra que, mesmo quando eu erro ou fico difícil, eu nunca faço pra te machucar.
+                Eu ainda tô aprendendo a ser melhor pra você — e eu nunca vou desistir de nós dois.
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="note-card" aria-expanded="false">
+            <div class="note-top">
+              <span class="note-title">Quando você duvidar do meu amor...</span>
+              <span class="note-toggle" aria-hidden="true">+</span>
+            </div>
+            <div class="note-content">
+              <div>
+                Olha pra essas fotos e lembra que eu escolheria você de novo em qualquer lugar, em qualquer dia.
+                Você é a pessoa mais especial da minha vida, e eu gosto de você muito mais do que eu consigo explicar.
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="note-card" aria-expanded="false">
+            <div class="note-top">
+              <span class="note-title">Quando você tiver um dia pesado...</span>
+              <span class="note-toggle" aria-hidden="true">+</span>
+            </div>
+            <div class="note-content">
+              <div>
+                Corre pro meu abraço. Eu posso não resolver todos os problemas do mundo, mas eu prometo
+                ser o seu abrigo, ouvir tudo o que você quiser falar e fazer de tudo pra arrancar um sorriso seu.
+              </div>
+            </div>
+          </button>
+
+          <button type="button" class="note-card" aria-expanded="false">
+            <div class="note-top">
+              <span class="note-title">O que eu prometo pra nós dois...</span>
+              <span class="note-toggle" aria-hidden="true">+</span>
+            </div>
+            <div class="note-content">
+              <div>
+                Prometo te cuidar, te respeitar, te valorizar e comemorar cada conquista sua como se fosse minha.
+                Obrigado por me aguentar e por fazer a minha vida infinitamente melhor.
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <h2>Te amo, Hellen.</h2>
+      <p>
+        Eu não sou perfeito e sei que ainda tenho muito pra melhorar, mas o meu coração é todo seu.
+        Obrigado por continuar aqui comigo. ♥
+      </p>
+      <button type="button" class="hug-btn" id="hugBtn">Mandar um abraço agora ♥</button>
+      <div class="hug-feedback" id="hugFeedback" role="status" aria-live="polite"></div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de fotos">
+    <button type="button" class="lightbox-close" id="lbClose" aria-label="Fechar foto">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+    <div class="lightbox-box">
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-caption" id="lbCaption"></div>
+      <div class="lightbox-counter" id="lbCounter"></div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lbNext" aria-label="Próxima foto">›</button>
+  </div>
+
+  <script>
+    // Interactive "Abre quando" cards
+    document.querySelectorAll('.note-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        const isOpen = card.classList.toggle('is-open');
+        card.setAttribute('aria-expanded', String(isOpen));
+      });
+    });
+
+    // Gallery Lightbox
+    const polaroids = Array.from(document.querySelectorAll('.polaroid'));
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCaption = document.getElementById('lbCaption');
+    const lbCounter = document.getElementById('lbCounter');
+    let currentIndex = 0;
+
+    function openLightbox(index) {
+      currentIndex = (index + polaroids.length) % polaroids.length;
+      const item = polaroids[currentIndex];
+      const img = item.querySelector('img');
+      const caption = item.querySelector('.polaroid-caption').textContent;
+      lbImg.src = img.getAttribute('src');
+      lbImg.alt = img.getAttribute('alt');
+      lbCaption.textContent = caption;
+      lbCounter.textContent = `${currentIndex + 1} / ${polaroids.length}`;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    polaroids.forEach((btn, idx) => {
+      btn.addEventListener('click', () => openLightbox(idx));
+    });
+
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrev').addEventListener('click', () => openLightbox(currentIndex - 1));
+    document.getElementById('lbNext').addEventListener('click', () => openLightbox(currentIndex + 1));
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
+      if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
+    });
+
+    // Subtle floating hearts
+    function spawnHeart(burst = false) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const h = document.createElement('span');
+      h.className = 'floating-heart';
+      h.textContent = ['♥', '♡', '❤'][Math.floor(Math.random() * 3)];
+      h.style.left = (burst ? 25 + Math.random() * 50 : Math.random() * 100) + 'vw';
+      h.style.fontSize = (burst ? 16 + Math.random() * 20 : 12 + Math.random() * 14) + 'px';
+      h.style.animationDuration = (burst ? 3.5 + Math.random() * 2.5 : 6 + Math.random() * 5) + 's';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 11000);
+    }
+
+    setInterval(() => spawnHeart(false), 1100);
+
+    // Virtual hug button
+    const hugBtn = document.getElementById('hugBtn');
+    const hugFeedback = document.getElementById('hugFeedback');
+    hugBtn.addEventListener('click', () => {
+      for (let i = 0; i < 16; i++) {
+        setTimeout(() => spawnHeart(true), i * 80);
+      }
+      hugFeedback.textContent = 'Abraço enviado! Obrigado por existir na minha vida, Hellen ♥';
+      hugFeedback.classList.add('show');
+    });
+  </script>
 </body>
 </html>
